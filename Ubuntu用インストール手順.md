@@ -25,3 +25,8 @@ $ sudo apt-get install sqlite3
 ```shell-prompt
 $ sudo apt-get install mecab libmecab-dev mecab-ipadic-utf8
 ```
+6. NodeJSをインストールする。
+```shell-prompt
+$ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+$ sudo apt-get install -y nodejs
+```
