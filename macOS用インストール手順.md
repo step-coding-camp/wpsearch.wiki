@@ -22,3 +22,4 @@ gitがインストールされていなかった場合は、以下のコマン�
 ```shell-session
 $ brew install git
 ```
+4. [ここ](https://nodejs.org/dist/v8.10.0/node-v8.10.0.pkg)からNodeJSのインストーラーをダウンロードして実行する。
