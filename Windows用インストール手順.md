@@ -30,7 +30,12 @@ $ sudo apt-get install sqlite3
 ```shell-prompt
 $ sudo apt-get install mecab libmecab-dev mecab-ipadic-utf8
 ```
-7. 以下のコマンドをコピペした時に文字化けしないことを確認する
+7. NodeJSをインストールする。
+```shell-prompt
+$ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+$ sudo apt-get install -y nodejs
+```
+8. 以下のコマンドをコピペした時に文字化けしないことを確認する
 ```shell-prompt
 $ echo あいう
 ```
